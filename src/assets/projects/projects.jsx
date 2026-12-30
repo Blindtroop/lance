@@ -20,15 +20,16 @@ const projects = [
     initials:    "MTN",
   },
 
-   {
-    title:       "Echoes",
-    description: "Echoes is an anonymous real-time chat platform that allows users to connect and converse freely without revealing their identity. Designed for privacy-first communication, it features instant messaging, ephemeral conversations, and a minimal interface focused on authentic expression.",    tags:        ["React", "Tailwind", "Firebase"],
-    live:        "https://myechoesapp.vercel.app/",       
-    github:      "https://github.com/Blindtroop/echoes",   
-    gradient:    "linear-gradient(135deg, #0a1020 0%, #001a30 100%)",
-    accentColor: "#38BDF8",
-    initials:    "Echoes",
-  },
+  {
+  title:       "SIDEKICK AI",
+  description: "SIDEKICK is an AI-powered personal companion designed for natural, intelligent conversations. Built to remember meaningful details across chats, it combines conversational AI with automatic memory extraction and persistent chat history, creating a more personal experience that evolves with every interaction.",
+  tags:        ["React", "Tailwind CSS", "Firebase", "Google Gemini API", "Node.js", "Express"],
+  live:        "https://sidekick-seven-lime.vercel.app/",
+  github:      "https://github.com/Blindtroop/SIDEKICK",
+  gradient:    "linear-gradient(135deg, #101827 0%, #172554 100%)",
+  accentColor: "#818CF8",
+  initials:    "SIDEKICK",
+},
 
    {
     title:       "Mbaikia",
